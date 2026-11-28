@@ -8,7 +8,7 @@ import pandas as pd
 
 
 def main():
-    date_range = pd.date_range(start="2024-01-01", periods=48, freq="H")
+    date_range = pd.date_range(start="2024-01-01", periods=48, freq="h")
     data = {
         "temperature": np.random.normal(35, 2, len(date_range)),
         "weight": 50 + np.cumsum(np.random.normal(0.2, 0.1, len(date_range))),
